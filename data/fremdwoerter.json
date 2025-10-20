@@ -1,0 +1,1464 @@
+{
+  "fremdwoerter": [
+    {
+      "id": 1,
+      "fremdwort": "Abusus",
+      "bedeutung": "Missbrauch"
+    },
+    {
+      "id": 2,
+      "fremdwort": "Myokarditis",
+      "bedeutung": "Herzmuskelentzündung"
+    },
+    {
+      "id": 3,
+      "fremdwort": "Miosis",
+      "bedeutung": "Pupillenverengung"
+    },
+    {
+      "id": 4,
+      "fremdwort": "Septum",
+      "bedeutung": "Herzscheidewand"
+    },
+    {
+      "id": 5,
+      "fremdwort": "Pankreatitis",
+      "bedeutung": "Entzündung der Bauchspeicheldrüse"
+    },
+    {
+      "id": 6,
+      "fremdwort": "Vasodilatation",
+      "bedeutung": "GefÃ¤ÃŸerweiterung"
+    },
+    {
+      "id": 7,
+      "fremdwort": "DMS-Kontrolle",
+      "bedeutung": "Durchblutung, Motorik, SensibilitÃ¤t"
+    },
+    {
+      "id": 8,
+      "fremdwort": "Linksherzinsuffizienz",
+      "bedeutung": "SchwÃ¤che der linken Herzkammer"
+    },
+    {
+      "id": 9,
+      "fremdwort": "Phlebothrombose",
+      "bedeutung": "VenÃ¶ser GefÃ¤ÃŸverschluss"
+    },
+    {
+      "id": 10,
+      "fremdwort": "Parasuizid",
+      "bedeutung": "Suizidversuch ohne ernsthafte TÃ¶tungsabsicht/Hilferuf"
+    },
+    {
+      "id": 11,
+      "fremdwort": "Inkubationszeit",
+      "bedeutung": "Zeit von der Ansteckung bis zum Ausbruch der Krankheit"
+    },
+    {
+      "id": 12,
+      "fremdwort": "Auskultation",
+      "bedeutung": "AbhÃ¶ren der Lunge mit einem Stethoskop"
+    },
+    {
+      "id": 13,
+      "fremdwort": "Kussmaul-Atmung",
+      "bedeutung": "Tiefe, beschleunigte Atmung bei Azidose"
+    },
+    {
+      "id": 14,
+      "fremdwort": "ACS",
+      "bedeutung": "Akutes Koronarsyndrom"
+    },
+    {
+      "id": 15,
+      "fremdwort": "Hyperventilation",
+      "bedeutung": "ÃœbermÃ¤ÃŸig schnelle oder tiefe Atmung"
+    },
+    {
+      "id": 16,
+      "fremdwort": "Herzbettlagerung",
+      "bedeutung": "OberkÃ¶rper hoch, Beine hÃ¤ngen lassen"
+    },
+    {
+      "id": 17,
+      "fremdwort": "Fritsch'sche Lagerung",
+      "bedeutung": "Lagerung bei gynÃ¤kologischer Blutung"
+    },
+    {
+      "id": 18,
+      "fremdwort": "OrgL",
+      "bedeutung": "Organisatorischer Leiter"
+    },
+    {
+      "id": 19,
+      "fremdwort": "STU",
+      "bedeutung": "Schnelle Trauma-Untersuchung"
+    },
+    {
+      "id": 20,
+      "fremdwort": "Phobie",
+      "bedeutung": "Extreme unbegrÃ¼ndete Angst"
+    },
+    {
+      "id": 21,
+      "fremdwort": "Cheyne-Stokes-Atmung",
+      "bedeutung": "Atmung mit An- und Abschwellung bis zur Apnoe"
+    },
+    {
+      "id": 22,
+      "fremdwort": "Gallenkolik",
+      "bedeutung": "Krampfartige Schmerzen durch Gallensteine"
+    },
+    {
+      "id": 23,
+      "fremdwort": "Paradoxe Atmung",
+      "bedeutung": "Instabiler Thorax bei Rippenserienfraktur"
+    },
+    {
+      "id": 24,
+      "fremdwort": "Krepitation",
+      "bedeutung": "Knirschen bei KnochenbrÃ¼chen"
+    },
+    {
+      "id": 25,
+      "fremdwort": "Atropin",
+      "bedeutung": "Gift der Tollkirsche"
+    },
+    {
+      "id": 26,
+      "fremdwort": "Respiratorische Azidose",
+      "bedeutung": "ÃœbersÃ¤uerung durch ungenÃ¼gende CO2-Abatmung"
+    },
+    {
+      "id": 27,
+      "fremdwort": "Apoplex",
+      "bedeutung": "Schlaganfall"
+    },
+    {
+      "id": 28,
+      "fremdwort": "Ileus",
+      "bedeutung": "Darmverschluss"
+    },
+    {
+      "id": 29,
+      "fremdwort": "Lungenemphysem",
+      "bedeutung": "Chronische ÃœberblÃ¤hung der Lunge"
+    },
+    {
+      "id": 30,
+      "fremdwort": "Sopor",
+      "bedeutung": "Tiefe SchlÃ¤frigkeit, erweckbar durch Schmerzreiz"
+    },
+    {
+      "id": 31,
+      "fremdwort": "Claviculafraktur",
+      "bedeutung": "SchlÃ¼sselbeinbruch"
+    },
+    {
+      "id": 32,
+      "fremdwort": "Glasgow-Coma-Scale",
+      "bedeutung": "Bewertungssystem fÃ¼r BewusstseinsstÃ¶rungen"
+    },
+    {
+      "id": 33,
+      "fremdwort": "Desinfektion",
+      "bedeutung": "Reduktion der Keimzahl"
+    },
+    {
+      "id": 34,
+      "fremdwort": "Vena cava Kompressionssyndrom",
+      "bedeutung": "Kompression der groÃŸen Hohlvene in der Schwangerschaft"
+    },
+    {
+      "id": 35,
+      "fremdwort": "Crash-Rettung",
+      "bedeutung": "Schnelle Rettung bei unmittelbarer Lebensgefahr"
+    },
+    {
+      "id": 36,
+      "fremdwort": "Kapnographie",
+      "bedeutung": "Messung des CO2-Gehalts in der Ausatemluft"
+    },
+    {
+      "id": 37,
+      "fremdwort": "Bradykardie",
+      "bedeutung": "Verlangsamung der Herzfrequenz"
+    },
+    {
+      "id": 38,
+      "fremdwort": "Druckinfusion",
+      "bedeutung": "Beschleunigte Infusion durch Ã¤uÃŸeren Druck"
+    },
+    {
+      "id": 39,
+      "fremdwort": "Asthma bronchiale",
+      "bedeutung": "Chronische Atemwegserkrankung mit Bronchospasmus"
+    },
+    {
+      "id": 40,
+      "fremdwort": "Diaphragma",
+      "bedeutung": "Zwerchfell"
+    },
+    {
+      "id": 41,
+      "fremdwort": "Gaster",
+      "bedeutung": "Magen"
+    },
+    {
+      "id": 42,
+      "fremdwort": "Hepar",
+      "bedeutung": "Leber"
+    },
+    {
+      "id": 43,
+      "fremdwort": "Scapula",
+      "bedeutung": "Schulterblatt"
+    },
+    {
+      "id": 44,
+      "fremdwort": "Pulsoxymetrie",
+      "bedeutung": "Messung der SauerstoffsÃ¤ttigung im Blut"
+    },
+    {
+      "id": 45,
+      "fremdwort": "APGAR-Schema",
+      "bedeutung": "Bewertung von Neugeborenen"
+    },
+    {
+      "id": 46,
+      "fremdwort": "Abdomen",
+      "bedeutung": "Bauchraum"
+    },
+    {
+      "id": 47,
+      "fremdwort": "Abwehrspannung",
+      "bedeutung": "Bauchmuskelanspannung"
+    },
+    {
+      "id": 48,
+      "fremdwort": "AED",
+      "bedeutung": "automatisierter externer Defibrillator"
+    },
+    {
+      "id": 49,
+      "fremdwort": "aerob",
+      "bedeutung": "mit Sauerstoff"
+    },
+    {
+      "id": 50,
+      "fremdwort": "AF",
+      "bedeutung": "Vorhofflimmern"
+    },
+    {
+      "id": 51,
+      "fremdwort": "Akutes Koronarsyndrom (ACS)",
+      "bedeutung": "akutes Koronarsyndrom"
+    },
+    {
+      "id": 52,
+      "fremdwort": "Alkalose",
+      "bedeutung": "Basenüberschuss im Blut"
+    },
+    {
+      "id": 53,
+      "fremdwort": "Alveolen",
+      "bedeutung": "Lungenbläschen"
+    },
+    {
+      "id": 54,
+      "fremdwort": "Amnesie (retrograde Amnesie)",
+      "bedeutung": "Erinnerungslücke (rückwirkend)"
+    },
+    {
+      "id": 55,
+      "fremdwort": "Amputat",
+      "bedeutung": "amputierter Körperteil"
+    },
+    {
+      "id": 56,
+      "fremdwort": "anaerob",
+      "bedeutung": "ohne Sauerstoff"
+    },
+    {
+      "id": 57,
+      "fremdwort": "Analgesie",
+      "bedeutung": "Schmerzfreiheit"
+    },
+    {
+      "id": 58,
+      "fremdwort": "Anamnese (Eigen-/Fremd-)",
+      "bedeutung": "Krankengeschichte"
+    },
+    {
+      "id": 59,
+      "fremdwort": "Anaphylaxie",
+      "bedeutung": "schwere allergische Reaktion"
+    },
+    {
+      "id": 60,
+      "fremdwort": "Aneurysma",
+      "bedeutung": "Gefäßaussackung"
+    },
+    {
+      "id": 61,
+      "fremdwort": "Angina pectoris (stabil/instabil)",
+      "bedeutung": "Brustenge (stabil/instabil)"
+    },
+    {
+      "id": 62,
+      "fremdwort": "Anisokorie",
+      "bedeutung": "ungleiche Pupillengröße"
+    },
+    {
+      "id": 63,
+      "fremdwort": "Antidot",
+      "bedeutung": "Gegenmittel"
+    },
+    {
+      "id": 64,
+      "fremdwort": "Aorta",
+      "bedeutung": "Hauptschlagader"
+    },
+    {
+      "id": 65,
+      "fremdwort": "Aortenklappe",
+      "bedeutung": "Klappe der Hauptschlagader"
+    },
+    {
+      "id": 66,
+      "fremdwort": "Apathie",
+      "bedeutung": "Gefühlslosigkeit"
+    },
+    {
+      "id": 67,
+      "fremdwort": "Apnoe",
+      "bedeutung": "Atemstillstand"
+    },
+    {
+      "id": 68,
+      "fremdwort": "Appendix",
+      "bedeutung": "Wurmfortsatz"
+    },
+    {
+      "id": 69,
+      "fremdwort": "Appendizitis",
+      "bedeutung": "Blinddarmentzündung"
+    },
+    {
+      "id": 70,
+      "fremdwort": "Applikation",
+      "bedeutung": "Medikamentenverabreichung"
+    },
+    {
+      "id": 71,
+      "fremdwort": "Arachnoidea",
+      "bedeutung": "Spinngewebshaut"
+    },
+    {
+      "id": 72,
+      "fremdwort": "Arrhythmie",
+      "bedeutung": "Herzrhythmusstörung"
+    },
+    {
+      "id": 73,
+      "fremdwort": "Arteriosklerose",
+      "bedeutung": "Gefäßverkalkung"
+    },
+    {
+      "id": 74,
+      "fremdwort": "Asystolie",
+      "bedeutung": "Herzstillstand"
+    },
+    {
+      "id": 75,
+      "fremdwort": "Aszites",
+      "bedeutung": "Bauchwassersucht"
+    },
+    {
+      "id": 76,
+      "fremdwort": "Ataxie",
+      "bedeutung": "Störung der Bewegungskoordination"
+    },
+    {
+      "id": 77,
+      "fremdwort": "Atresie",
+      "bedeutung": "angeborener Verschluss"
+    },
+    {
+      "id": 78,
+      "fremdwort": "Azidose",
+      "bedeutung": "Übersäuerung"
+    },
+    {
+      "id": 79,
+      "fremdwort": "Beck'scher Bohreffekt",
+      "bedeutung": "erhöhte Sauerstoffabgabe bei niedrigem pH-Wert"
+    },
+    {
+      "id": 80,
+      "fremdwort": "bilateral",
+      "bedeutung": "beidseitig"
+    },
+    {
+      "id": 81,
+      "fremdwort": "Bronchospasmus",
+      "bedeutung": "Krampf der Bronchialmuskulatur"
+    },
+    {
+      "id": 82,
+      "fremdwort": "Caput succedaneum",
+      "bedeutung": "Geburtsgeschwulst"
+    },
+    {
+      "id": 83,
+      "fremdwort": "cervical",
+      "bedeutung": "den Hals betreffend"
+    },
+    {
+      "id": 84,
+      "fremdwort": "Cephalohämatom",
+      "bedeutung": "Bluterguss unter der Knochenhaut"
+    },
+    {
+      "id": 85,
+      "fremdwort": "Commotio cerebri",
+      "bedeutung": "Gehirnerschütterung"
+    },
+    {
+      "id": 86,
+      "fremdwort": "Contusio cerebri",
+      "bedeutung": "Gehirnprellung"
+    },
+    {
+      "id": 87,
+      "fremdwort": "COPD",
+      "bedeutung": "chronisch obstruktive Lungenerkrankung"
+    },
+    {
+      "id": 88,
+      "fremdwort": "CPR",
+      "bedeutung": "Herz-Lungen-Wiederbelebung"
+    },
+    {
+      "id": 89,
+      "fremdwort": "Cushing-Reflex",
+      "bedeutung": "Blutdruckanstieg bei erhöhtem Hirndruck"
+    },
+    {
+      "id": 90,
+      "fremdwort": "Cyanose",
+      "bedeutung": "Blaufärbung"
+    },
+    {
+      "id": 91,
+      "fremdwort": "Dekubitus",
+      "bedeutung": "Druckgeschwür"
+    },
+    {
+      "id": 92,
+      "fremdwort": "Desorientiertheit",
+      "bedeutung": "Verwirrung bezüglich Zeit, Ort oder Person"
+    },
+    {
+      "id": 93,
+      "fremdwort": "Defibrillation",
+      "bedeutung": "Elektroschock zur Behandlung von Kammerflimmern"
+    },
+    {
+      "id": 94,
+      "fremdwort": "Diffusion",
+      "bedeutung": "Stoffaustausch durch Konzentrationsgefälle"
+    },
+    {
+      "id": 95,
+      "fremdwort": "distal",
+      "bedeutung": "körperfern"
+    },
+    {
+      "id": 96,
+      "fremdwort": "Dopamin",
+      "bedeutung": "Hormon und Neurotransmitter"
+    },
+    {
+      "id": 97,
+      "fremdwort": "dorsal",
+      "bedeutung": "zum Rücken hin"
+    },
+    {
+      "id": 98,
+      "fremdwort": "Dura mater",
+      "bedeutung": "harte Hirnhaut"
+    },
+    {
+      "id": 99,
+      "fremdwort": "Dyspnoe",
+      "bedeutung": "Atemnot"
+    },
+    {
+      "id": 100,
+      "fremdwort": "Dysrhythmie",
+      "bedeutung": "Herzrhythmusstörung"
+    },
+    {
+      "id": 101,
+      "fremdwort": "Dystrophie",
+      "bedeutung": "Entwicklungsstörung"
+    },
+    {
+      "id": 102,
+      "fremdwort": "EEG",
+      "bedeutung": "Elektroenzephalogramm"
+    },
+    {
+      "id": 103,
+      "fremdwort": "EKG",
+      "bedeutung": "Elektrokardiogramm"
+    },
+    {
+      "id": 104,
+      "fremdwort": "Ekzem",
+      "bedeutung": "Hautentzündung"
+    },
+    {
+      "id": 105,
+      "fremdwort": "Embolie",
+      "bedeutung": "Gefäßverschluss durch Blutgerinnsel"
+    },
+    {
+      "id": 106,
+      "fremdwort": "endokrin",
+      "bedeutung": "nach innen abgebend"
+    },
+    {
+      "id": 107,
+      "fremdwort": "Endometrium",
+      "bedeutung": "Gebärmutterschleimhaut"
+    },
+    {
+      "id": 108,
+      "fremdwort": "endotracheal",
+      "bedeutung": "in der Luftröhre"
+    },
+    {
+      "id": 109,
+      "fremdwort": "Endotoxin",
+      "bedeutung": "Bakteriengift"
+    },
+    {
+      "id": 110,
+      "fremdwort": "Epidemiologie",
+      "bedeutung": "Lehre von der Ausbreitung von Krankheiten"
+    },
+    {
+      "id": 111,
+      "fremdwort": "Epiduralraum",
+      "bedeutung": "Raum zwischen Knochen und harter Hirnhaut"
+    },
+    {
+      "id": 112,
+      "fremdwort": "Epiglottis",
+      "bedeutung": "Kehldeckel"
+    },
+    {
+      "id": 113,
+      "fremdwort": "Epilepsie",
+      "bedeutung": "Krampfleiden"
+    },
+    {
+      "id": 114,
+      "fremdwort": "Epistaxis",
+      "bedeutung": "Nasenbluten"
+    },
+    {
+      "id": 115,
+      "fremdwort": "Erythem",
+      "bedeutung": "Hautrötung"
+    },
+    {
+      "id": 116,
+      "fremdwort": "Exazerbation",
+      "bedeutung": "Verschlechterung einer chronischen Krankheit"
+    },
+    {
+      "id": 117,
+      "fremdwort": "Exsikkose",
+      "bedeutung": "Austrocknung"
+    },
+    {
+      "id": 118,
+      "fremdwort": "Exstubation",
+      "bedeutung": "Entfernung des Beatmungsschlauchs"
+    },
+    {
+      "id": 119,
+      "fremdwort": "Extravasation",
+      "bedeutung": "Austritt von Flüssigkeit aus Gefäßen"
+    },
+    {
+      "id": 120,
+      "fremdwort": "Fraktur",
+      "bedeutung": "Knochenbruch"
+    },
+    {
+      "id": 121,
+      "fremdwort": "frontal",
+      "bedeutung": "zur Stirn gehörend"
+    },
+    {
+      "id": 122,
+      "fremdwort": "Galvanisation",
+      "bedeutung": "Behandlung mit schwachem Gleichstrom"
+    },
+    {
+      "id": 123,
+      "fremdwort": "Gastrointestinaltrakt",
+      "bedeutung": "Magen-Darm-Trakt"
+    },
+    {
+      "id": 124,
+      "fremdwort": "Gerinnung",
+      "bedeutung": "Blutgerinnung"
+    },
+    {
+      "id": 125,
+      "fremdwort": "GCS",
+      "bedeutung": "Glasgow Coma Scale"
+    },
+    {
+      "id": 126,
+      "fremdwort": "Grünspan-Verfärbung",
+      "bedeutung": "grünliche Verfärbung bei Kupfervergiftung"
+    },
+    {
+      "id": 127,
+      "fremdwort": "Hämatemesis",
+      "bedeutung": "Bluterbrechen"
+    },
+    {
+      "id": 128,
+      "fremdwort": "Hämatom",
+      "bedeutung": "Bluterguss"
+    },
+    {
+      "id": 129,
+      "fremdwort": "Hämatozhezie",
+      "bedeutung": "Blut im Stuhl"
+    },
+    {
+      "id": 130,
+      "fremdwort": "Hämoglobin",
+      "bedeutung": "roter Blutfarbstoff"
+    },
+    {
+      "id": 131,
+      "fremdwort": "Hämolyse",
+      "bedeutung": "Auflösung roter Blutkörperchen"
+    },
+    {
+      "id": 132,
+      "fremdwort": "Hämoptoe",
+      "bedeutung": "Bluthusten"
+    },
+    {
+      "id": 133,
+      "fremdwort": "Hämorrhagie",
+      "bedeutung": "Blutung"
+    },
+    {
+      "id": 134,
+      "fremdwort": "Hämatokrit",
+      "bedeutung": "Anteil der roten Blutkörperchen"
+    },
+    {
+      "id": 135,
+      "fremdwort": "Hämostase",
+      "bedeutung": "Blutstillung"
+    },
+    {
+      "id": 136,
+      "fremdwort": "Herpes",
+      "bedeutung": "Viruserkrankung mit Bläschenbildung"
+    },
+    {
+      "id": 137,
+      "fremdwort": "Hirnödem",
+      "bedeutung": "Schwellung des Gehirns"
+    },
+    {
+      "id": 138,
+      "fremdwort": "Hormon",
+      "bedeutung": "Botenstoff"
+    },
+    {
+      "id": 139,
+      "fremdwort": "Hydrozephalus",
+      "bedeutung": "Wasserkopf"
+    },
+    {
+      "id": 140,
+      "fremdwort": "Hyperglykämie",
+      "bedeutung": "erhöhter Blutzucker"
+    },
+    {
+      "id": 141,
+      "fremdwort": "Hyperthermie",
+      "bedeutung": "Überwärmung"
+    },
+    {
+      "id": 142,
+      "fremdwort": "Hypertonie",
+      "bedeutung": "Bluthochdruck"
+    },
+    {
+      "id": 143,
+      "fremdwort": "Hypertrophie",
+      "bedeutung": "Vergrößerung"
+    },
+    {
+      "id": 144,
+      "fremdwort": "Hypoglykämie",
+      "bedeutung": "Unterzucker"
+    },
+    {
+      "id": 145,
+      "fremdwort": "Hypothermie",
+      "bedeutung": "Unterkühlung"
+    },
+    {
+      "id": 146,
+      "fremdwort": "Hypotonie",
+      "bedeutung": "niedriger Blutdruck"
+    },
+    {
+      "id": 147,
+      "fremdwort": "Hypoxie",
+      "bedeutung": "Sauerstoffmangel"
+    },
+    {
+      "id": 148,
+      "fremdwort": "Immunsystem",
+      "bedeutung": "Abwehrsystem"
+    },
+    {
+      "id": 149,
+      "fremdwort": "Infarkt",
+      "bedeutung": "Gewebstod durch Durchblutungsstörung"
+    },
+    {
+      "id": 150,
+      "fremdwort": "Infiltration",
+      "bedeutung": "Eindringen von Flüssigkeit ins Gewebe"
+    },
+    {
+      "id": 151,
+      "fremdwort": "Inflammation",
+      "bedeutung": "Entzündung"
+    },
+    {
+      "id": 152,
+      "fremdwort": "Infusion",
+      "bedeutung": "Flüssigkeitszufuhr über die Vene"
+    },
+    {
+      "id": 153,
+      "fremdwort": "Inspektion",
+      "bedeutung": "Betrachtung"
+    },
+    {
+      "id": 154,
+      "fremdwort": "Instillation",
+      "bedeutung": "tropfenweise Verabreichung"
+    },
+    {
+      "id": 155,
+      "fremdwort": "Intubation",
+      "bedeutung": "Einführung eines Beatmungsschlauchs"
+    },
+    {
+      "id": 156,
+      "fremdwort": "intravenös",
+      "bedeutung": "in die Vene"
+    },
+    {
+      "id": 157,
+      "fremdwort": "intraossär",
+      "bedeutung": "in den Knochen"
+    },
+    {
+      "id": 158,
+      "fremdwort": "Intoxikation",
+      "bedeutung": "Vergiftung"
+    },
+    {
+      "id": 159,
+      "fremdwort": "intrakraniell",
+      "bedeutung": "innerhalb des Schädels"
+    },
+    {
+      "id": 160,
+      "fremdwort": "Ischämie",
+      "bedeutung": "Minderdurchblutung"
+    },
+    {
+      "id": 161,
+      "fremdwort": "Karotis",
+      "bedeutung": "Halsschlagader"
+    },
+    {
+      "id": 162,
+      "fremdwort": "Ketoazidose",
+      "bedeutung": "Übersäuerung durch Ketonkörper"
+    },
+    {
+      "id": 163,
+      "fremdwort": "Kleinhirn",
+      "bedeutung": "Teil des Gehirns für Gleichgewicht"
+    },
+    {
+      "id": 164,
+      "fremdwort": "Koagulopathie",
+      "bedeutung": "Gerinnungsstörung"
+    },
+    {
+      "id": 165,
+      "fremdwort": "Kollaps",
+      "bedeutung": "Kreislaufzusammenbruch"
+    },
+    {
+      "id": 166,
+      "fremdwort": "Koma",
+      "bedeutung": "Bewusstlosigkeit"
+    },
+    {
+      "id": 167,
+      "fremdwort": "kontralateral",
+      "bedeutung": "auf der gegenüberliegenden Seite"
+    },
+    {
+      "id": 168,
+      "fremdwort": "Kontraindikation",
+      "bedeutung": "Gegenanzeige"
+    },
+    {
+      "id": 169,
+      "fremdwort": "Kontraktion",
+      "bedeutung": "Zusammenziehung"
+    },
+    {
+      "id": 170,
+      "fremdwort": "Krepitation",
+      "bedeutung": "Knirschen"
+    },
+    {
+      "id": 171,
+      "fremdwort": "Kurzatmigkeit",
+      "bedeutung": "erschwerte Atmung"
+    },
+    {
+      "id": 172,
+      "fremdwort": "Laryngospasmus",
+      "bedeutung": "Kehlkopfkrampf"
+    },
+    {
+      "id": 173,
+      "fremdwort": "lateral",
+      "bedeutung": "seitlich"
+    },
+    {
+      "id": 174,
+      "fremdwort": "Letalität",
+      "bedeutung": "Sterblichkeitsrate"
+    },
+    {
+      "id": 175,
+      "fremdwort": "Lipothymie",
+      "bedeutung": "kurze Bewusstlosigkeit"
+    },
+    {
+      "id": 176,
+      "fremdwort": "Lumbalpunktion",
+      "bedeutung": "Entnahme von Nervenwasser"
+    },
+    {
+      "id": 177,
+      "fremdwort": "Luxation",
+      "bedeutung": "Verrenkung"
+    },
+    {
+      "id": 178,
+      "fremdwort": "Makula",
+      "bedeutung": "gelber Fleck der Netzhaut"
+    },
+    {
+      "id": 179,
+      "fremdwort": "Masken-Beatmung",
+      "bedeutung": "Beatmung über Gesichtsmaske"
+    },
+    {
+      "id": 180,
+      "fremdwort": "medial",
+      "bedeutung": "zur Mitte hin"
+    },
+    {
+      "id": 181,
+      "fremdwort": "Melaena",
+      "bedeutung": "Teerstuhl"
+    },
+    {
+      "id": 182,
+      "fremdwort": "Meningitis",
+      "bedeutung": "Hirnhautentzündung"
+    },
+    {
+      "id": 183,
+      "fremdwort": "Metabolismus",
+      "bedeutung": "Stoffwechsel"
+    },
+    {
+      "id": 184,
+      "fremdwort": "Metastase",
+      "bedeutung": "Tochtergeschwulst"
+    },
+    {
+      "id": 185,
+      "fremdwort": "Myokardinfarkt",
+      "bedeutung": "Herzinfarkt"
+    },
+    {
+      "id": 186,
+      "fremdwort": "Mydriasis",
+      "bedeutung": "erweiterte Pupillen"
+    },
+    {
+      "id": 187,
+      "fremdwort": "Narkolepsie",
+      "bedeutung": "Schlafkrankheit"
+    },
+    {
+      "id": 188,
+      "fremdwort": "Narkose",
+      "bedeutung": "Betäubung"
+    },
+    {
+      "id": 189,
+      "fremdwort": "Nekrose",
+      "bedeutung": "Gewebstod"
+    },
+    {
+      "id": 190,
+      "fremdwort": "Nephritis",
+      "bedeutung": "Nierenentzündung"
+    },
+    {
+      "id": 191,
+      "fremdwort": "Neuralgie",
+      "bedeutung": "Nervenschmerz"
+    },
+    {
+      "id": 192,
+      "fremdwort": "Nystagmus",
+      "bedeutung": "Augenzittern"
+    },
+    {
+      "id": 193,
+      "fremdwort": "Obstipation",
+      "bedeutung": "Verstopfung"
+    },
+    {
+      "id": 194,
+      "fremdwort": "Ödema",
+      "bedeutung": "Wassereinlagerung"
+    },
+    {
+      "id": 195,
+      "fremdwort": "Oesophagus",
+      "bedeutung": "Speiseröhre"
+    },
+    {
+      "id": 196,
+      "fremdwort": "Oligurie",
+      "bedeutung": "verminderte Harnausscheidung"
+    },
+    {
+      "id": 197,
+      "fremdwort": "Orthopnoe",
+      "bedeutung": "Atemnot im Liegen"
+    },
+    {
+      "id": 198,
+      "fremdwort": "Osmose",
+      "bedeutung": "Druckausgleich durch Membran"
+    },
+    {
+      "id": 199,
+      "fremdwort": "Palpation",
+      "bedeutung": "Betasten"
+    },
+    {
+      "id": 200,
+      "fremdwort": "Panikattacke",
+      "bedeutung": "plötzliche intensive Angst"
+    },
+    {
+      "id": 201,
+      "fremdwort": "Paralyse",
+      "bedeutung": "Lähmung"
+    },
+    {
+      "id": 202,
+      "fremdwort": "Parese",
+      "bedeutung": "unvollständige Lähmung"
+    },
+    {
+      "id": 203,
+      "fremdwort": "Pathologie",
+      "bedeutung": "Krankheitslehre"
+    },
+    {
+      "id": 204,
+      "fremdwort": "Perforation",
+      "bedeutung": "Durchbruch"
+    },
+    {
+      "id": 205,
+      "fremdwort": "Perfusion",
+      "bedeutung": "Durchblutung"
+    },
+    {
+      "id": 206,
+      "fremdwort": "Perikard",
+      "bedeutung": "Herzbeutel"
+    },
+    {
+      "id": 207,
+      "fremdwort": "peripher",
+      "bedeutung": "am Rand liegend"
+    },
+    {
+      "id": 208,
+      "fremdwort": "Peritoneum",
+      "bedeutung": "Bauchfell"
+    },
+    {
+      "id": 209,
+      "fremdwort": "Peritonitis",
+      "bedeutung": "Bauchfellentzündung"
+    },
+    {
+      "id": 210,
+      "fremdwort": "Petechien",
+      "bedeutung": "punktförmige Blutungen"
+    },
+    {
+      "id": 211,
+      "fremdwort": "Pharyngitis",
+      "bedeutung": "Rachenentzündung"
+    },
+    {
+      "id": 212,
+      "fremdwort": "Phlegmone",
+      "bedeutung": "tiefe Entzündung des Bindegewebes"
+    },
+    {
+      "id": 213,
+      "fremdwort": "Photophobie",
+      "bedeutung": "Lichtscheu"
+    },
+    {
+      "id": 214,
+      "fremdwort": "Physiologie",
+      "bedeutung": "Lehre der Körperfunktionen"
+    },
+    {
+      "id": 215,
+      "fremdwort": "Pia mater",
+      "bedeutung": "weiche Hirnhaut"
+    },
+    {
+      "id": 216,
+      "fremdwort": "Placenta",
+      "bedeutung": "Mutterkuchen"
+    },
+    {
+      "id": 217,
+      "fremdwort": "Plazenta praevia",
+      "bedeutung": "vor dem Muttermund liegende Plazenta"
+    },
+    {
+      "id": 218,
+      "fremdwort": "Pleura",
+      "bedeutung": "Lungenfell"
+    },
+    {
+      "id": 219,
+      "fremdwort": "Pleuritis",
+      "bedeutung": "Rippenfellentzündung"
+    },
+    {
+      "id": 220,
+      "fremdwort": "Pneumonie",
+      "bedeutung": "Lungenentzündung"
+    },
+    {
+      "id": 221,
+      "fremdwort": "Pneumothorax",
+      "bedeutung": "Luft im Brustraum"
+    },
+    {
+      "id": 222,
+      "fremdwort": "Polyurie",
+      "bedeutung": "vermehrte Harnausscheidung"
+    },
+    {
+      "id": 223,
+      "fremdwort": "Präeklampsie",
+      "bedeutung": "Schwangerschaftsbluthochdruck"
+    },
+    {
+      "id": 224,
+      "fremdwort": "Prämedikation",
+      "bedeutung": "Vorbehandlung"
+    },
+    {
+      "id": 225,
+      "fremdwort": "Prognose",
+      "bedeutung": "Vorhersage des Krankheitsverlaufs"
+    },
+    {
+      "id": 226,
+      "fremdwort": "proximal",
+      "bedeutung": "körpernah"
+    },
+    {
+      "id": 227,
+      "fremdwort": "Psychose",
+      "bedeutung": "schwere seelische Erkrankung"
+    },
+    {
+      "id": 228,
+      "fremdwort": "Pulmonalarterie",
+      "bedeutung": "Lungenschlagader"
+    },
+    {
+      "id": 229,
+      "fremdwort": "Pupille",
+      "bedeutung": "Sehloch"
+    },
+    {
+      "id": 230,
+      "fremdwort": "Pyrogen",
+      "bedeutung": "fiebererzeugend"
+    },
+    {
+      "id": 231,
+      "fremdwort": "Rachitis",
+      "bedeutung": "Knochenerweichung bei Kindern"
+    },
+    {
+      "id": 232,
+      "fremdwort": "Radiologie",
+      "bedeutung": "Strahlenheilkunde"
+    },
+    {
+      "id": 233,
+      "fremdwort": "Reflux",
+      "bedeutung": "Rückfluss"
+    },
+    {
+      "id": 234,
+      "fremdwort": "Reanimation",
+      "bedeutung": "Wiederbelebung"
+    },
+    {
+      "id": 235,
+      "fremdwort": "Reizleitung",
+      "bedeutung": "Weiterleitung von Nervenimpulsen"
+    },
+    {
+      "id": 236,
+      "fremdwort": "Remission",
+      "bedeutung": "Rückgang der Krankheit"
+    },
+    {
+      "id": 237,
+      "fremdwort": "Resektion",
+      "bedeutung": "operative Entfernung"
+    },
+    {
+      "id": 238,
+      "fremdwort": "Resistenz",
+      "bedeutung": "Widerstandsfähigkeit"
+    },
+    {
+      "id": 239,
+      "fremdwort": "Resorption",
+      "bedeutung": "Aufnahme"
+    },
+    {
+      "id": 240,
+      "fremdwort": "Retina",
+      "bedeutung": "Netzhaut"
+    },
+    {
+      "id": 241,
+      "fremdwort": "Ruptur",
+      "bedeutung": "Riss"
+    },
+    {
+      "id": 242,
+      "fremdwort": "Schock",
+      "bedeutung": "Kreislaufversagen"
+    },
+    {
+      "id": 243,
+      "fremdwort": "Sedierung",
+      "bedeutung": "Beruhigung"
+    },
+    {
+      "id": 244,
+      "fremdwort": "Sepsis",
+      "bedeutung": "Blutvergiftung"
+    },
+    {
+      "id": 245,
+      "fremdwort": "Sinus",
+      "bedeutung": "Bucht, Höhle"
+    },
+    {
+      "id": 246,
+      "fremdwort": "Somnolenz",
+      "bedeutung": "Schläfrigkeit"
+    },
+    {
+      "id": 247,
+      "fremdwort": "Status epilepticus",
+      "bedeutung": "anhaltender epileptischer Anfall"
+    },
+    {
+      "id": 248,
+      "fremdwort": "Stenose",
+      "bedeutung": "Verengung"
+    },
+    {
+      "id": 249,
+      "fremdwort": "Stethoskop",
+      "bedeutung": "Hörrohr"
+    },
+    {
+      "id": 250,
+      "fremdwort": "Stridor",
+      "bedeutung": "pfeifendes Atemgeräusch"
+    },
+    {
+      "id": 251,
+      "fremdwort": "Subarachnoidalblutung",
+      "bedeutung": "Blutung zwischen Gehirn und Hirnhaut"
+    },
+    {
+      "id": 252,
+      "fremdwort": "Subduralhämatom",
+      "bedeutung": "Bluterguss unter der harten Hirnhaut"
+    },
+    {
+      "id": 253,
+      "fremdwort": "subkutan",
+      "bedeutung": "unter die Haut"
+    },
+    {
+      "id": 254,
+      "fremdwort": "sublingual",
+      "bedeutung": "unter die Zunge"
+    },
+    {
+      "id": 255,
+      "fremdwort": "Synkope",
+      "bedeutung": "kurze Bewusstlosigkeit"
+    },
+    {
+      "id": 256,
+      "fremdwort": "Systole",
+      "bedeutung": "Herzkontraktion"
+    },
+    {
+      "id": 257,
+      "fremdwort": "Tachykardie",
+      "bedeutung": "schneller Puls"
+    },
+    {
+      "id": 258,
+      "fremdwort": "Tachypnoe",
+      "bedeutung": "beschleunigte Atmung"
+    },
+    {
+      "id": 259,
+      "fremdwort": "Tamponade",
+      "bedeutung": "Kompression des Herzens"
+    },
+    {
+      "id": 260,
+      "fremdwort": "Temperatur",
+      "bedeutung": "Körperwärme"
+    },
+    {
+      "id": 261,
+      "fremdwort": "Tetanus",
+      "bedeutung": "Wundstarrkrampf"
+    },
+    {
+      "id": 262,
+      "fremdwort": "Tetanie",
+      "bedeutung": "Muskelkrämpfe durch Kalziummangel"
+    },
+    {
+      "id": 263,
+      "fremdwort": "Thrombus",
+      "bedeutung": "Blutgerinnsel"
+    },
+    {
+      "id": 264,
+      "fremdwort": "Thyreoidea",
+      "bedeutung": "Schilddrüse"
+    },
+    {
+      "id": 265,
+      "fremdwort": "Tinnitus",
+      "bedeutung": "Ohrgeräusche"
+    },
+    {
+      "id": 266,
+      "fremdwort": "Tonometrie",
+      "bedeutung": "Augendruckmessung"
+    },
+    {
+      "id": 267,
+      "fremdwort": "Tonsillitis",
+      "bedeutung": "Mandelentzündung"
+    },
+    {
+      "id": 268,
+      "fremdwort": "Toxikologie",
+      "bedeutung": "Giftlehre"
+    },
+    {
+      "id": 269,
+      "fremdwort": "Trachea",
+      "bedeutung": "Luftröhre"
+    },
+    {
+      "id": 270,
+      "fremdwort": "Tracheotomie",
+      "bedeutung": "Luftröhrenschnitt"
+    },
+    {
+      "id": 271,
+      "fremdwort": "Trauma",
+      "bedeutung": "Verletzung"
+    },
+    {
+      "id": 272,
+      "fremdwort": "Trepanation",
+      "bedeutung": "Schädelöffnung"
+    },
+    {
+      "id": 273,
+      "fremdwort": "Triage",
+      "bedeutung": "Sichtung und Einteilung"
+    },
+    {
+      "id": 274,
+      "fremdwort": "Tuberkulose",
+      "bedeutung": "Infektionskrankheit der Lunge"
+    },
+    {
+      "id": 275,
+      "fremdwort": "Ulkus",
+      "bedeutung": "Geschwür"
+    },
+    {
+      "id": 276,
+      "fremdwort": "Urämie",
+      "bedeutung": "Harnvergiftung"
+    },
+    {
+      "id": 277,
+      "fremdwort": "Urethra",
+      "bedeutung": "Harnröhre"
+    },
+    {
+      "id": 278,
+      "fremdwort": "Urogenitaltrakt",
+      "bedeutung": "Harn- und Geschlechtsorgane"
+    },
+    {
+      "id": 279,
+      "fremdwort": "Urtikaria",
+      "bedeutung": "Nesselsucht"
+    },
+    {
+      "id": 280,
+      "fremdwort": "Uterus",
+      "bedeutung": "Gebärmutter"
+    },
+    {
+      "id": 281,
+      "fremdwort": "Vakzination",
+      "bedeutung": "Impfung"
+    },
+    {
+      "id": 282,
+      "fremdwort": "Varikosis",
+      "bedeutung": "Krampfaderleiden"
+    },
+    {
+      "id": 283,
+      "fremdwort": "Vaskulitis",
+      "bedeutung": "Gefäßentzündung"
+    },
+    {
+      "id": 284,
+      "fremdwort": "Vasokonstriktion",
+      "bedeutung": "Gefäßverengung"
+    },
+    {
+      "id": 285,
+      "fremdwort": "ventral",
+      "bedeutung": "zum Bauch hin"
+    },
+    {
+      "id": 286,
+      "fremdwort": "Ventilation",
+      "bedeutung": "Belüftung"
+    },
+    {
+      "id": 287,
+      "fremdwort": "Ventrikel",
+      "bedeutung": "Herzkammer"
+    },
+    {
+      "id": 288,
+      "fremdwort": "Vertigo",
+      "bedeutung": "Schwindel"
+    },
+    {
+      "id": 289,
+      "fremdwort": "Viren",
+      "bedeutung": "Krankheitserreger"
+    },
+    {
+      "id": 290,
+      "fremdwort": "Vitalzeichen",
+      "bedeutung": "Lebenszeichen"
+    },
+    {
+      "id": 291,
+      "fremdwort": "Vomitus",
+      "bedeutung": "Erbrechen"
+    },
+    {
+      "id": 292,
+      "fremdwort": "Zyanose",
+      "bedeutung": "Blaufärbung durch Sauerstoffmangel"
+    }
+  ]
+}
