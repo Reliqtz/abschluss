@@ -1,0 +1,1004 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "Wie hoch ist der Sauerstoffgehalt der normalen Ausatemluft?",
+      "type": "text",
+      "correctAnswer": "17%",
+      "acceptedAnswers": ["17", "17%", "17 %"]
+    },
+    {
+      "id": 2,
+      "question": "Eine Crash-Rettung darf nur durchgeführt werden, wenn...",
+      "type": "multiple",
+      "options": [
+        "A. Frakturen der unteren Extremitäten vorliegen",
+        "B. Eine Verletzung der Halswirbelsäule vorliegt",
+        "C. Frakturen der oberen Extremitäten vorliegen",
+        "D. Eine andere Möglichkeit der schnellen und schonenden Rettung nicht besteht (z.B. brennendes Fahrzeug)",
+        "E. Eine Atemnot vorliegt"
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 3,
+      "question": "Was kann passieren, wenn der Nervus vagus durch kaltes Wasser gereizt wird?",
+      "type": "text",
+      "correctAnswer": "Bradykardie bis zum Kreislaufstillstand",
+      "acceptedAnswers": ["Bradykardie bis zum Kreislaufstillstand", "Bradykardie", "Kreislaufstillstand"]
+    },
+    {
+      "id": 4,
+      "question": "Wie verhalten Sie sich an einer Einsatzstelle mit gefährlichen Stoffen?\n1. festgestellte Kennzeichnungen am Schadensort an die Leitstelle weitergeben\n2. an den Gefahrenbereich nur so weit annähern, dass gerade keine Wirkung zu spüren ist\n3. keine eigenen Rettungsversuche bei unklarer Lage unternehmen\n4. Verletzte möglichst zügig Retten, da wir keine für Gefahrstoffe ausreichende Schutzausrüstung haben\n5. Mindestens 50m Abstand zum Gefahrenbereich halten, Windrichtung beachten",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 2 und 4 sind zutreffend",
+        "B. Nur die Antworten 1, 3 und 5 sind zutreffend",
+        "C. Nur die Antworten 3 und 5 sind zutreffend",
+        "D. Nur die Antworten 1 und 3 sind zutreffend",
+        "E. Alle Antworten 1 bis 5 sind zutreffend"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 5,
+      "question": "Wie viel Körperoberfläche ist betroffen, wenn ein Erwachsener nach einem Grillunfall folgende Körperstellen zweit- und drittgradig verbrannt hat:\n• Gesicht: Wangen, Nase, Kinn, Hals\n• Brustkorb: Vorderseite komplett\n• Arme: Vorderseite beider Arme",
+      "type": "text",
+      "correctAnswer": "22%",
+      "acceptedAnswers": ["22", "22%", "22 %"]
+    },
+    {
+      "id": 6,
+      "question": "Zur Inanspruchnahme des Wegerechtes...",
+      "type": "multiple",
+      "options": [
+        "A. Betätige das Fernlicht in Intervallen",
+        "B. Betätige ich nur das Einsatzhorn",
+        "C. Betätige ich das blaue Blinklicht zusammen mit dem Einsatzhorn",
+        "D. Betätige ich nur das blaue Blinklicht",
+        "E. Benötige ich weder das blaue Blinklicht noch Einsatzhorn"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 7,
+      "question": "Was wird mittels Kapnographie und Kapnometrie gemessen bzw. dargestellt?",
+      "type": "text",
+      "correctAnswer": "CO2-Gehalt in der Ausatemluft",
+      "acceptedAnswers": ["CO2-Gehalt in der Ausatemluft", "CO2 Gehalt", "CO2", "Kohlendioxid"]
+    },
+    {
+      "id": 8,
+      "question": "Welche Aussagen zum kindlichen Herz-Kreislauf-Stillstand sind zutreffend?\n1. Als Ursache für einen Kreislaufstillstand im Säuglingsalter, überwiegen plötzlicher Säuglingstod, Atemwegserkrankungen und Herzfehler\n2. Bei Säuglingen und Kleinkindern ist im Rahmen der Reanimation nur selten eine Defibrillation indiziert\n3. Bei Kleinkindern sind Hauptauslöser für einen Herz-Kreislauf-Stillstand Intoxikationen\n4. Im Kindsalter sind meist Hypoxie oder Atemstillstand Auslöser eines Kreislaufstillstandes\n5. Bei Neugeborenen stehen fast immer kardiale Ursachen im Vordergrund\n6. Aufgrund der besonderen kindlichen Anatomie sind Kreislaufstillstände im Kleinkindalter häufig",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 2 und 3 sind zutreffend",
+        "B. Nur die Antworten 1, 2 und 4 sind zutreffend",
+        "C. Nur die Antworten 1, 2 und 6 sind zutreffend",
+        "D. Alle Antworten 1 bis 6 sind zutreffend",
+        "E. Nur die Antworten 1, 2, 4 und 6 sind zutreffend"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 9,
+      "question": "Was bedeutet Vasodilatation?",
+      "type": "text",
+      "correctAnswer": "Gefäßerweiterung",
+      "acceptedAnswers": ["Gefäßerweiterung", "Gefässerweiterung", "Erweiterung der Gefäße"]
+    },
+    {
+      "id": 10,
+      "question": "An welchen typischen Symptomen kann ein Schlaganfall erkannt werden?\n1. Schwäche und/oder Gefühlsstörungen einer Körperseite\n2. Wesensveränderungen\n3. Unfähigkeit zu sprechen oder Schwierigkeiten, Gesprochenes zu verstehen\n4. Rücken- und Oberbauchschmerzen\n5. Schwindel mit Gangunsicherheit\n6. Akute Kopfschmerzen",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 3, 5 und 6 sind zutreffend",
+        "B. Alle Antworten 1 bis 6 sind zutreffend",
+        "C. Nur die Antworten 1, 2 und 3 sind zutreffend",
+        "D. Nur die Antworten 1, 2, 3, 5 und 6 sind zutreffend",
+        "E. Nur die Antworten 1, 3 und 5 sind zutreffend"
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 11,
+      "question": "Sie wenden eine Universalschiene (Aluminiumpolsterschiene) zur Ruhigstellung einer Unterarmfraktur an. Was muss nach der Anlage der Schiene erfolgen?",
+      "type": "text",
+      "correctAnswer": "DMS-Kontrolle",
+      "acceptedAnswers": ["DMS-Kontrolle", "DMS Kontrolle", "DMS"]
+    },
+    {
+      "id": 12,
+      "question": "Welche der folgenden Kriterien dienen der Beurteilung nach der Glasgow-Coma-Scale (GCS)?\n1. Fähigkeit, die Augen zu öffnen\n2. Blutzucker\n3. Schutzreflexe\n4. Fähigkeit, verbale Antworten zu geben\n5. Pupillenreaktion\n6. Fähigkeit, gezielte Bewegungen auszuführen",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 3, 4 und 6 sind zutreffend",
+        "B. Alle Antworten 1 bis 6 sind zutreffend",
+        "C. Nur die Antworten 1, 4 und 6 sind zutreffend",
+        "D. Nur die Antworten 1, 2 und 5 sind zutreffend",
+        "E. Nur die Antworten 2, 3 und 5 sind zutreffend"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 13,
+      "question": "Was versteht man unter Desinfektion?",
+      "type": "multiple",
+      "options": [
+        "A. Abtöten aller Dauerformen von Bakterien, Viren und Pilzen",
+        "B. Ausschließliches Abtöten von Viren",
+        "C. Reduktion der Keimzahl in dem Maße, dass von dort keine Infektion mehr auszugehen kann",
+        "D. Abtöten aller vorhandenen Keime (auch Sporen)",
+        "E. Ausschließliches Abtöten von Bakterien und Sporen"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 14,
+      "question": "Wodurch entstehen thermische Wunden?\n1. Durch Kontakt mit offenen Flammen\n2. Durch Reibung\n3. Durch Unterkühlung z.B. in Folge von Alkoholkonsum\n4. Durch Minderdurchblutung an exponierten Körperstellen bei großer Kälte\n5. Durch sehr hohes Fieber (>41°C)\n6. Durch elektrischen Strom",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 2, 4, 5 und 6 sind zutreffend",
+        "B. Nur die Antworten 1, 2 und 6 sind zutreffend",
+        "C. Nur die Antworten 1, 2, 4 und 5 sind zutreffend",
+        "D. Nur die Antworten 1, 2, 4 und 6 sind zutreffend",
+        "E. Alle Antworten 1 bis 6 sind zutreffend"
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 15,
+      "question": "Wie lagern Sie eine Patientin mit Vena cava Kompressionssyndrom und erhaltenem Bewusstsein?",
+      "type": "text",
+      "correctAnswer": "Linksseitenlage",
+      "acceptedAnswers": ["Linksseitenlage", "Linke Seitenlage", "links"]
+    },
+    {
+      "id": 16,
+      "question": "Ab welcher Voltzahl spricht man von Hochspannung?",
+      "type": "text",
+      "correctAnswer": "1.000 Volt",
+      "acceptedAnswers": ["1000", "1.000", "1000 Volt", "1.000 Volt", "1000V", "1.000V"]
+    },
+    {
+      "id": 17,
+      "question": "Welche Aussagen zum Transport des Patienten auf der Fahrtrage sind falsch?\n1. Der Patient soll gegen die Blickrichtung gefahren werden\n2. Der Patient soll in Blickrichtung gefahren werden\n3. Der Patient soll nicht gesagt werden, wo es hingeht\n4. Anstöße an Hindernissen sind wichtig, um zu zeigen, dass es vorwärts geht\n5. Die Arme des Patienten werden mit Gurten fixiert",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 2, 3, 4 und 5 sind anzukreuzen",
+        "B. Nur die Antwort 1 ist anzukreuzen",
+        "C. Nur die Antworten 1 und 3 sind anzukreuzen",
+        "D. Nur die Antworten 1, 3, 4 und 5 sind anzukreuzen",
+        "E. Nur die Antwort 2 ist anzukreuzen"
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 18,
+      "question": "Worauf muss das Rettungsdienstpersonal bei der Transportverweigerung eines Patienten achten?\n1. Der Patient muss über seinen Zustand und die daraus resultierenden möglichen Gefahren belehrt werden\n2. Der Patient muss darauf hingewiesen werden, dass er sich umgehend selbst in ärztliche Behandlung begeben soll\n3. Der Patient muss wissen, dass er eigenverantwortlich handelt\n4. Das Rettungsdienstpersonal muss diesen Vorfall dokumentieren und möglichst vom Patienten und/oder von Zeugen unterschreiben lassen\n5. Im Zweifelsfall ist ein Notarzt hinzuzuziehen",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 2 und 3 sind zutreffend",
+        "B. Alle Antworten 1 - 5 sind zutreffend",
+        "C. Nur die Antworten 2 und 4 sind zutreffend",
+        "D. Nur die Antworten 1, 2 und 4 sind zutreffend",
+        "E. Nur die Antworten 2, 3, 4 und 5 sind zutreffend"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 19,
+      "question": "Beim Einsatz der Druckinfusion gilt, dass...",
+      "type": "multiple",
+      "options": [
+        "A. die Belüftungsöffnung des Infusionssystems geöffnet bleiben muss",
+        "B. diese Technik zum Offenhalten eines venösen Zugangs bei Hypertonikern dient",
+        "C. die Infusionsgeschwindigkeit durch die Höhe des Drucks auf den Infusionsbeutel bestimmt wird",
+        "D. die Durchflussrate der Venenverweilkanüle keine Rolle spielt",
+        "E. diese Technik nur bei Kristalloiden Lösungen anwendbar ist"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 20,
+      "question": "Wer ist bei einer Großschadenslage für die Personal-, Material- und Fahrzeuglogistik verantwortlich?",
+      "type": "text",
+      "correctAnswer": "OrgL",
+      "acceptedAnswers": ["OrgL", "Organisatorischer Leiter", "Organisatorischer Leiter Rettungsdienst"]
+    },
+    {
+      "id": 21,
+      "question": "Wie lautet die medizinische Bezeichnung für eine Entzündung der Bauchspeicheldrüse?",
+      "type": "text",
+      "correctAnswer": "Pankreatitis",
+      "acceptedAnswers": ["Pankreatitis"]
+    },
+    {
+      "id": 22,
+      "question": "Welches Medikament dürfen Sie als Rettungssanitäter eigenverantwortlich einem Patienten mit akutem Asthmaanfall verabreichen?",
+      "type": "multiple",
+      "options": [
+        "A. Keines der genannten Medikamente",
+        "B. Berotec",
+        "C. Dexamethason",
+        "D. Prednisolon",
+        "E. Theophyllin"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 23,
+      "question": "Welche der nachfolgenden Aussagen zum Atmungssystem sind zutreffend?\n1. Im Rachen kreuzen sich Luftweg und Speiseweg\n2. Der Kehldeckel verschließt beim Atmen die Speiseröhre\n3. Die Luftröhre besteht unter anderem aus hufeisenförmigen Knorpelspangen\n4. Die Luftröhre ist mit einer Schleimhaut mit Flimmerepithel ausgekleidet\n5. Das Brustfell setzt sich aus Rippenfell und Lungenfell zusammen",
+      "type": "multiple",
+      "options": [
+        "A. Alle Antworten 1 bis 5 sind zutreffend",
+        "B. Nur die Antworten 2, 3, 4 und 5 sind zutreffend",
+        "C. Nur die Antworten 1, 2, 3 und 4 sind zutreffend",
+        "D. Nur die Antworten 1, 2, 4 und 5 sind zutreffend",
+        "E. Nur die Antworten 1, 3, 4 und 5 sind zutreffend"
+      ],
+      "correctAnswer": "E"
+    },
+    {
+      "id": 24,
+      "question": "Welche der folgenden Erkennungsmerkmale treffen auf das Zustandsbild 'Sopor' zu?\n1. tiefe Schläfrigkeit\n2. Augenöffnen auf laute Ansprache\n3. Erweckbarkeit durch Schmerzreiz\n4. Vollständiger Ausfall der Schutzreflexe\n5. Erinnerungslücke",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 3 und 4 sind zutreffend",
+        "B. Nur die Antworten 1, 2, 3 und 4 sind zutreffend",
+        "C. Nur die Antworten 1, 3 und 5 sind zutreffend",
+        "D. Alle Antworten 1 bis 5 sind zutreffend",
+        "E. Nur die Antworten 1 und 3 sind zutreffend"
+      ],
+      "correctAnswer": "E"
+    },
+    {
+      "id": 25,
+      "question": "Bei welcher Vergiftung können fehlerhafte Werte in der Pulsoxymetrie angezeigt werden?",
+      "type": "text",
+      "correctAnswer": "CO-Vergiftung",
+      "acceptedAnswers": ["CO-Vergiftung", "CO Vergiftung", "Kohlenmonoxid", "Kohlenmonoxidvergiftung"]
+    },
+    {
+      "id": 26,
+      "question": "Welche Gefahren drohen bei einer Claviculafraktur?\n1. Fettembolie\n2. Zwerchfelldurchspießung\n3. Herzbeuteltamponade\n4. Durchspießung der Arteria/Vena subclavia\n5. Durchspießen der Lunge",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 4 und 5 sind zutreffend",
+        "B. Nur die Antworten 3, 4 und 5 sind zutreffend",
+        "C. Nur die Antworten 1, 4 und 5 sind zutreffend",
+        "D. Nur die Antworten 2 und 4 sind zutreffend",
+        "E. Nur die Antworten 1 und 4 sind zutreffend"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 27,
+      "question": "Worauf können folgende Symptome hinweisen?\n• Zyanose\n• Blutdruckabfall, Tachykardie\n• Atemnot, Rasselgeräusche beim Atmen\n• gestaute Halsvenen",
+      "type": "text",
+      "correctAnswer": "Linksherzinsuffizienz/Kardiales Lungenödem",
+      "acceptedAnswers": ["Linksherzinsuffizienz", "Kardiales Lungenödem", "Linksherz-Insuffizienz", "Lungenödem"]
+    },
+    {
+      "id": 28,
+      "question": "Welche Grundsätze sollten Sie beim Heben und Tragen beachten?\n1. alles allein heben, um die Koordination mit dem Kollegen einfach zu gestalten\n2. möglichst Hilfsmittel zum Tragen benutzen\n3. beim Tragen eines liegenden Patienten mit dem Tragetuch durch enge Treppenhäuser ggf. Tragehilfe nachfordern\n4. Umlagern in Absprache mit dem Kollegen durchführen\n5. Arbeitshöhe möglichst an die eigene Körpergröße anpassen",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 2, 3, 4 und 5 sind zutreffend",
+        "B. Alle Antworten 1 bis 5 sind zutreffend",
+        "C. Nur die Antworten 1, 3 und 4 sind zutreffend",
+        "D. Nur die Antworten 2, 3 und 4 sind zutreffend",
+        "E. Nur die Antwort 1 ist zutreffend"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 29,
+      "question": "Ordnen Sie zu: Missbrauch",
+      "type": "text",
+      "correctAnswer": "Abusus",
+      "acceptedAnswers": ["Abusus"]
+    },
+    {
+      "id": 30,
+      "question": "Ordnen Sie zu: Herzmuskelentzündung",
+      "type": "text",
+      "correctAnswer": "Myokarditis",
+      "acceptedAnswers": ["Myokarditis"]
+    },
+    {
+      "id": 31,
+      "question": "Ordnen Sie zu: Pupillenverengung",
+      "type": "text",
+      "correctAnswer": "Miosis",
+      "acceptedAnswers": ["Miosis"]
+    },
+    {
+      "id": 32,
+      "question": "Ordnen Sie zu: Herzscheidewand",
+      "type": "text",
+      "correctAnswer": "Septum",
+      "acceptedAnswers": ["Septum"]
+    },
+    {
+      "id": 33,
+      "question": "Bei welchem der nachfolgenden Krankheitsbilder handelt es sich nicht um einen zerebralen Krampfanfall?",
+      "type": "multiple",
+      "options": [
+        "A. tonische Anfälle",
+        "B. Absencen",
+        "C. klonische Anfälle",
+        "D. Tetanus",
+        "E. Grand mal Anfälle"
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 34,
+      "question": "Wodurch entsteht meist eine respiratorische Azidose?\n1. durch eine ungenügende CO²-Abatmung\n2. durch einen verminderten Gasaustausch in der Lunge\n3. durch hohen Blutverlust\n4. durch eine stoffwechselbedingte Zunahme saurer Substanzen\n5. durch vermehrte Verluste basischer Substanzen",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 2 und 4 sind zutreffend",
+        "B. Nur die Antworten 4 und 5 zutreffend",
+        "C. Nur die Antworten 1, 2 und 3 sind zutreffend",
+        "D. Nur die Antworten 1 und 2 sind zutreffend",
+        "E. Nur die Antworten 2, 4 und 5 sind zutreffend"
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 35,
+      "question": "Wen betrifft die Anschnallpflicht im Rettungsdienst?",
+      "type": "multiple",
+      "options": [
+        "A. Niemand muss im Rettungswagen angeschnallt sein",
+        "B. Nur die Patienten",
+        "C. Alle, die mitfahren, müssen angeschnallt sein",
+        "D. Der Patientenbetreuer muss nicht angeschnallt sein",
+        "E. Nur das Rettungsdienstpersonal"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 36,
+      "question": "Welche Aussagen zum Herz sind zutreffend?\n1. Der Sinusknoten erregt zuerst die Muskulatur der beiden Vorhöfe\n2. Über die Koronarvene wird der Herzmuskel mit Sauerstoff versorgt\n3. Die Durchblutung der Herzkranzarterien wird durch die Windkesselfunktion ermöglicht\n4. Zwischen Vorhöfen und Kammern befinden sich Taschenklappen\n5. Der AV-Knoten kann eine Frequenz von 40-50 Impulsen erzeugen",
+      "type": "multiple",
+      "options": [
+        "A. Alle Antworten 1 bis 5 sind zutreffend",
+        "B. Nur die Antworten 1, 3, 4 und 5 sind zutreffend",
+        "C. Nur die Antworten 1, 3 und 5 sind zutreffend",
+        "D. Nur die Antworten 1, 2, 3 und 5 sind zutreffend",
+        "E. Nur die Antworten 1, 2, 4 und 5 sind zutreffend"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 37,
+      "question": "Welche Maßnahmen ergreifen Sie zur Versorgung eines Patienten mit Verdacht auf einen Apoplex?\n1. Sicherung der Vitalfunktion\n2. Lagerung abhängig von Blutdruck und Bewusstseinslage\n3. Sauerstoffgabe mindestens 4-6 l/min., ggf. assistierte/kontrollierte Beatmung\n4. Überwachung von RR, EKG, SpO2, Bewusstsein\n5. Peripher-venösen Zugang auf betroffener Seite legen\n6. Blutzuckerkontrolle\n7. Ruhigstellung der gelähmten Extremität mit einer Universalpolsterschiene\n8. Dokumentation des neurologischen Untersuchungsbefundes (z.B. nach GCS)",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 2, 3, 4, 6 und 8 sind zutreffend",
+        "B. Alle Antworten 1 bis 8 sind zutreffend",
+        "C. Nur die Antworten 1, 2, 4, 6, 7 und 8 sind zutreffend",
+        "D. Nur die Antworten 1, 2, 3, 5, 6 und 8 sind zutreffend",
+        "E. Nur die Antworten 1, 2, 3, 6, 7 und 8 sind zutreffend"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 38,
+      "question": "Welche Aussage zu Sonden und Drainagen ist zutreffend?",
+      "type": "multiple",
+      "options": [
+        "A. Ist eine Sonde verstopft, wird sie mit Infusionslösung (Ringer-Lösung) und einer großen sterilen Spritze vorsichtig freigespült",
+        "B. Sonden und Drainagen müssen vor und während des Transports immer sicher am Patienten fixiert werden",
+        "C. Ist eine Sonde oder Drainage verstopft, sollte man vorsichtig daran ziehen, um einen möglichen Knick in der Leitung zu beseitigen",
+        "D. Sonden und Drainagen werden während des Transports grundsätzlich abgeklemmt",
+        "E. Sonden und Drainagen müssen nicht steril sein"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 39,
+      "question": "Bei der Blutdruckmessung...\n1. werden mit dem Stethoskop die Strömungsgeräusche in der Arterie abgehört\n2. wird die Manschette über die Kleidung gelegt, um Druckstellen zu vermeiden\n3. spielt die Breite der Manschette keine Rolle\n4. Kann der diastolische Wert nur mit dem Stethoskop ermittelt werden\n5. Wird immer ein Stethoskop benötigt",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1 und 4 sind zutreffend",
+        "B. Nur die Antworten 1, 2 und 4 sind zutreffend",
+        "C. Nur die Antworten 1, 3 und 5 sind zutreffend",
+        "D. Nur die Antworten 2 und 3 sind zutreffend",
+        "E. Alle Antworten 1 bis 5 sind zutreffend"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 40,
+      "question": "Wie viel Blut kann bei einer Verletzung in das Becken einbluten?",
+      "type": "text",
+      "correctAnswer": "2-3 Liter",
+      "acceptedAnswers": ["2-3 Liter", "2-3L", "2-3 L", "2 bis 3 Liter", "2l", "3l"]
+    },
+    {
+      "id": 41,
+      "question": "Was sind mögliche Ursachen für eine Nackensteifigkeit?\n1. Meningitis\n2. Querschnittslähmung\n3. Hirndruckanstieg\n4. Schleudertrauma\n5. Hitzschlag\n6. Sonnenstich\n7. Hirninfarkt\n8. Epilepsie",
+      "type": "multiple",
+      "options": [
+        "A. Alle Antworten 1 bis 8 sind zutreffend",
+        "B. Nur die Antworten 1, 3, 4 und 6 sind zutreffend",
+        "C. Nur die Antworten 1, 4, 7 und 8 sind zutreffend",
+        "D. Nur die Antworten 1, 3, 5 und 7 sind zutreffend",
+        "E. Nur die Antworten 1, 3, 5 und 6 sind zutreffend"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 42,
+      "question": "Wodurch entsteht kaffeesatzartiges Erbrechen?",
+      "type": "text",
+      "correctAnswer": "Kontakt von Blut mit Magensäure",
+      "acceptedAnswers": ["Kontakt von Blut mit Magensäure", "Blut und Magensäure", "Magenblutung"]
+    },
+    {
+      "id": 43,
+      "question": "Welche Aussage zur Registrierung ist nicht zutreffend?",
+      "type": "multiple",
+      "options": [
+        "A. Es werden Verletzte/Kranke, unverletzte Betroffene und Einsatzkräfte registriert",
+        "B. Alle Einsatzkräfte (RD, SanD, BtD) wirken bei der Registrierung mit",
+        "C. Die Registrierung dient auch der Einsatzplanung",
+        "D. Kann ein bewusstloser Verletzter keine Angaben machen, kann er auch nicht registriert werden",
+        "E. Die Registrierung liefert die Daten für die Auskunftsstelle (Verbleib von Personen)"
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 44,
+      "question": "Welche der nachfolgend aufgeführten Anzeichen können auf eine Verletzung des Brustkorbes hinweisen?\n1. zunehmende Atemnot\n2. Ringen nach Luft\n3. Abgang von Stuhl und Urin\n4. starke Schmerzen bei Atmen\n5. starkes Erbrechen\n6. evtl. Aushusten von hellem Blut",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 2, 3, 4 und 6 sind zutreffend",
+        "B. Nur die Antworten 1, 2, 4, 5 und 6 sind zutreffend",
+        "C. Nur die Antworten 1, 2, 4 und 5 sind zutreffend",
+        "D. Alle Antworten 1 bis 6 sind zutreffend",
+        "E. Nur die Antworten 1, 2, 3, 4 und 5 sind zutreffend"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 45,
+      "question": "Welches Krankheitsbild kann zu Koterbrechen, Stuhlverhalt und zum Auftreiben der Bauchdecke führen?",
+      "type": "text",
+      "correctAnswer": "Ileus/Darmverschluss",
+      "acceptedAnswers": ["Ileus", "Darmverschluss", "Ileus/Darmverschluss"]
+    },
+    {
+      "id": 46,
+      "question": "Welche der genannten Symptome können bei einem Patienten im Alkoholentzugsdelir auftreten?\n1. Halluzination\n2. Bewusstlosigkeit auf Grund eines Krampfanfalls\n3. Desorientiertheit\n4. Zittern (Tremor)\n5. Blutunterlaufene Augäpfel",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 2 und 4 sind zutreffend",
+        "B. Alle Antworten 1 bis 5 sind zutreffend",
+        "C. Nur die Antworten 1, 3 und 4 sind zutreffend",
+        "D. Nur die Antworten 1, 2, 3 und 4 sind zutreffend",
+        "E. Nur die Antworten 1 und 4 sind zutreffend"
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 47,
+      "question": "Welche der folgenden Komplikationen können durch das Legen eines peripher-venösen Zuganges entstehen?\n1. Durchstechen der Vene\n2. Infektionsrisiko an der Einstichstelle\n3. versehentliche arterielle Punktion\n4. Hämatombildung an der Einstichstelle\n5. Anschwellen des Gewebes bei laufender Infusion\n6. Abbrechen der Punktionsnadel\n7. Kollaps der Angehörigen",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 2, 3 und 4 sind zutreffend",
+        "B. Alle Antworten 1 bis 7 sind zutreffend",
+        "C. Nur die Antworten 1, 2, 3, 4 und 7 sind zutreffend",
+        "D. Nur die Antworten 1, 3, 5 und 7 sind zutreffend",
+        "E. Nur die Antworten 1, 2, 3, 4 und 5 sind zutreffend"
+      ],
+      "correctAnswer": "E"
+    },
+    {
+      "id": 48,
+      "question": "Welche der nachfolgenden Aussagen zu den Verdauungs- und Bauchorganen ist falsch?",
+      "type": "multiple",
+      "options": [
+        "A. Die Leber liegt im linken Oberbauch",
+        "B. Die Speiseröhre ist ein etwa 25cm langer Muskelschlauch",
+        "C. Die Aufgabe des Magens ist es, die Nahrung mit Magensaft zu durchmischen",
+        "D. Der Dünndarm besteht aus dem Zwölffingerdarm, dem Leerdarm und dem Krummdarm",
+        "E. Die Bauchspeicheldrüse sondert wichtige Verdauungsenzyme ab und produziert Insulin und Glukagon"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 49,
+      "question": "In welchen Fällen/Situationen unterliegen Sie nicht der Schweigepflicht?\n1. bei Einwilligung des Patienten\n2. Wenn Sie vom Patienten davon entbunden werden\n3. Nach dem Tod des Patienten\n4. Beim Übergabegespräch Rettungsdienstmitarbeiter – Pflegepersonal\n5. Beim Übergabegespräch Rettungsdienstmitarbeiter – Arzt",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 4 und 5 sind zutreffend",
+        "B. Alle Antworten 1 bis 5 sind zutreffend",
+        "C. Nur die Antworten 1, 2, 4 und 5 sind zutreffend",
+        "D. Nur die Antworten 1, 2 und 3 sind zutreffend",
+        "E. Nur die Antworten 1, 3 und 5 sind zutreffend"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 50,
+      "question": "Was wird im EKG dargestellt bzw. aufgezeichnet?",
+      "type": "multiple",
+      "options": [
+        "A. die mechanische Aktivität des Herzmuskels",
+        "B. die Wirksamkeit von Neurotransmittern am Herzmuskel",
+        "C. die elektrische Aktivität der Herzmuskelzellen",
+        "D. die elektrischen Potentialunterschiede an den Herzkammern",
+        "E. die neuromuskuläre Polarisierung an den Herzmuskelfasern"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 51,
+      "question": "Wie lange dauert eine normale Schwangerschaft?",
+      "type": "text",
+      "correctAnswer": "38-42 Wochen",
+      "acceptedAnswers": ["38-42 Wochen", "40 Wochen", "9 Monate", "280 Tage"]
+    },
+    {
+      "id": 52,
+      "question": "Welche der folgenden Aussagen zum Blut trifft nicht zu?",
+      "type": "multiple",
+      "options": [
+        "A. Die Blutgruppen werden A, B, AB und 0 bezeichnet",
+        "B. Der Wasseranteil im Blutplasma beträgt ca. 90%",
+        "C. Die Blutmenge eines normalgewichtigen Erwachsenen beträgt ca. 50ml pro Kilogramm Körpergewicht",
+        "D. Der Sauerstofftransport im Blut erfolgt gebunden an das Hämoglobin",
+        "E. Im Blut sind Stoffe wie Ionen, Glukose, Enzyme, Hormone, Kreatin und Harnstoff erhalten"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 53,
+      "question": "Wer hat folgende Normwerte?\n• AF 40/min\n• AZV 20 – 40 ml",
+      "type": "text",
+      "correctAnswer": "Neugeborenes",
+      "acceptedAnswers": ["Neugeborenes", "Neugeborene", "Baby"]
+    },
+    {
+      "id": 54,
+      "question": "Ordnen Sie zu: Diaphragma",
+      "type": "text",
+      "correctAnswer": "Zwerchfell",
+      "acceptedAnswers": ["Zwerchfell"]
+    },
+    {
+      "id": 55,
+      "question": "Ordnen Sie zu: Gaster",
+      "type": "text",
+      "correctAnswer": "Magen",
+      "acceptedAnswers": ["Magen"]
+    },
+    {
+      "id": 56,
+      "question": "Ordnen Sie zu: Hepar",
+      "type": "text",
+      "correctAnswer": "Leber",
+      "acceptedAnswers": ["Leber"]
+    },
+    {
+      "id": 57,
+      "question": "Ordnen Sie zu: Scapula",
+      "type": "text",
+      "correctAnswer": "Schulterblatt",
+      "acceptedAnswers": ["Schulterblatt"]
+    },
+    {
+      "id": 58,
+      "question": "Um eine Keimverschleppung zu verhindern, müssen beim Wäschewechsel folgende Hygieneregeln beachtet werden:\n1. Nach dem Anfassen von Schmutzwäsche ist eine Hygienische Händedesinfektion durchzuführen\n2. Saubere Wäsche darf mit Schmutzwäsche in Berührungen kommen\n3. Schmutzwäsche muss körpernah getragen werden\n4. Nach dem Anfassen von Schmutzwäsche ist eine chirurgische Händedesinfektion durchzuführen\n5. Schmutzwäsche muss in den vorgesehenen Behälter abgeworfen werden",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 3 und 4 sind zutreffend",
+        "B. Nur die Antworten 1 und 5 sind zutreffend",
+        "C. Nur die Antworten 1, 2 und 4 sind zutreffend",
+        "D. Alle Antworten 1 bis 5 sind zutreffend",
+        "E. Nur die Antworten 1, 2, 3 und 4 sind zutreffend"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 59,
+      "question": "Ein 16-jähriges Mädchen ist mit dem Mountainbike gestürzt. Sie klagt über Schmerzen im rechten Oberbauch. Welche Organe können betroffen sein?\n1. Darm\n2. Leber\n3. Gallenblase\n4. Milz\n5. Bauchspeicheldrüse\n6. Magen",
+      "type": "multiple",
+      "options": [
+        "A. Alle Antworten 1 bis 6 sind zutreffend",
+        "B. Nur die Antworten 2, 3 und 5 sind zutreffend",
+        "C. Nur die Antworten 1, 4, 5 und 6 sind zutreffend",
+        "D. Nur die Antworten 1, 2, 3, 5 und 6 sind zutreffend",
+        "E. Nur die Antworten 2 und 3 sind zutreffend"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 60,
+      "question": "Welche der nachfolgend aufgeführten Aufgaben erfüllt das Blut?\n1. Abwehrfunktion\n2. Wärmeregulation\n3. Transportfunktion\n4. Gerinnung\n5. Pufferfunktion",
+      "type": "multiple",
+      "options": [
+        "A. Alle Antworten 1 bis 5 sind zutreffend",
+        "B. Nur die Antworten 1, 2 und 3 sind zutreffend",
+        "C. Nur die Antworten 1, 2 und 4 sind zutreffend",
+        "D. Nur die Antworten 2, 3 und 5 sind zutreffend",
+        "E. Nur die Antworten 2, 3 und 4 sind zutreffend"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 61,
+      "question": "Was ist eine Phlebothrombose?",
+      "type": "text",
+      "correctAnswer": "venöser Gefäßverschluss",
+      "acceptedAnswers": ["venöser Gefäßverschluss", "Venenthrombose", "Thrombose"]
+    },
+    {
+      "id": 62,
+      "question": "Welche Symptome können bei einer plötzlichen vollständigen Durchtrennung des Rückenmarks beobachtet werden?\n1. spastische Lähmungen der Extremitäten\n2. unwillkürlicher Abgang von Urin und Stuhl\n3. lokale tonisch-klonische Krämpfe\n4. Sensibilitätsstörungen\n5. Verlust sämtlicher Reflexe unterhalb der Verletzungsstelle",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 2 und 3 sind zutreffend",
+        "B. Alle Antworten 1 bis 5 sind zutreffend",
+        "C. Nur die Antworten 2, 4 und 5 sind zutreffend",
+        "D. Nur die Antworten 1, 2, 4 und 5 sind zutreffend",
+        "E. Nur die Antworten 1, 4 und 5 sind zutreffend"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 63,
+      "question": "Sie ermitteln bei einem Patienten einen Wert nach der Glasgow-Coma-Scale (GCS) von 4 Punkten. Welche Maßnahmen sind zutreffend?\n1. Der Notarzt ist zwingend nachzufordern\n2. Auf Grund einer lebensbedrohlichen Kreislaufstörung muss eine Schocklage durchgeführt werden\n3. Bei dem Patienten muss mit einer Aspiration gerechnet werden\n4. Zum Schutz vor möglichen Krampfanfällen sollte ein Beißkeil eingelegt werden\n5. Bei fehlender Atmung ist der Patient zu beatmen\n6. Der Patient muss bei erhaltener Atmung in die Seitenlagerung verbracht werden",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 2 und 4 sind zutreffend",
+        "B. Nur die Antworten 1, 3, 5 und 6 sind zutreffend",
+        "C. Nur die Antworten 1, 2, 3 und 5 sind zutreffend",
+        "D. Alle Antworten 1 bis 6 sind zutreffend",
+        "E. Nur die Antworten 1, 3, 4, 5 und 6 sind zutreffend"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 64,
+      "question": "Wie viele Punkte im APGAR-Schema erhält ein Neugeborenes mit folgenden Befunden?\n• Puls < 100/min. bei regelmäßiger Atmung\n• Träge Bewegungen bei Husten und Schreien\n• Rosiger Körperstamm",
+      "type": "text",
+      "correctAnswer": "7 Punkte",
+      "acceptedAnswers": ["7", "7 Punkte"]
+    },
+    {
+      "id": 65,
+      "question": "Welcher pathologische Atemtyp wird in der Abbildung dargestellt?",
+      "type": "text",
+      "correctAnswer": "Cheyne-Stokes-Atmung",
+      "acceptedAnswers": ["Cheyne-Stokes-Atmung", "Cheyne Stokes Atmung", "Cheyne-Stokes"]
+    },
+    {
+      "id": 66,
+      "question": "Welche der folgenden Symptome sind klassisch für eine Gallenkolik?\n1. ggf. ausstrahlender Schmerz in den rechten Oberbauch\n2. Übelkeit und Erbrechen\n3. akuter Blutdruckabfall\n4. wellenförmiger an- und abschwellende Schmerzen\n5. häufig unwillkürlicher Abgang von Stuhl oder Urin während der Schmerzschübe",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 2 und 3 sind zutreffend",
+        "B. Alle Antworten 1 bis 5 sind zutreffend",
+        "C. Nur die Antworten 2, 4 und 5 sind zutreffend",
+        "D. Nur die Antworten 1, 2, 4 und 5 sind zutreffend",
+        "E. Nur die Antworten 1, 4 und 5 sind zutreffend"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 67,
+      "question": "Welche der nachfolgend aufgeführten Anzeichen deuten auf eine Stauung nach einem angelegten Verband hin?\n1. Hervortreten der Arterien\n2. Hervortreten der Venen\n3. bleiche Verfärbung distal des Verbandes\n4. bleiche Verfärbung proximal des Verbandes\n5. rot-blaue Verfärbung distal des Verbandes\n6. rot-blaue Verfärbung proximal des Verbandes\n7. evtl. Verstärkung der Blutung (Durchbluten des Verbandes)\n8. Parästhesien (Kribbeln)",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 3 und 6 sind zutreffend",
+        "B. Nur die Antworten 2, 3 und 6 sind zutreffend",
+        "C. Nur die Antworten 2, 4, 5, 7 und 8 sind zutreffend",
+        "D. Nur die Antworten 2, 3, 6, 7 und 8 sind zutreffend",
+        "E. Nur die Antworten 2, 7 und 8 sind zutreffend"
+      ],
+      "correctAnswer": "E"
+    },
+    {
+      "id": 68,
+      "question": "Bei welcher Verletzung tritt die so genannte paradoxe Atmung auf?",
+      "type": "text",
+      "correctAnswer": "Rippenserienfraktur",
+      "acceptedAnswers": ["Rippenserienfraktur", "Instabiler Thorax"]
+    },
+    {
+      "id": 69,
+      "question": "Eine Pulsverlangsamung beobachtet man bei...",
+      "type": "multiple",
+      "options": [
+        "A. Blutungsanämie",
+        "B. Vergiftung mit Pflanzenschutzmitteln (z.B. mit Alkylphosphaten)",
+        "C. Hyperthyreose",
+        "D. Herzinsuffizienz",
+        "E. Tachykardie"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 70,
+      "question": "Wie bezeichnet man den Luftweg von der Nase bis zu den Bronchien?",
+      "type": "text",
+      "correctAnswer": "Luftleitendes System/anatomischer Totraum",
+      "acceptedAnswers": ["Luftleitendes System", "anatomischer Totraum", "Luftleitende Atemwege"]
+    },
+    {
+      "id": 71,
+      "question": "An welchen Zeichen erkennen Sie ein 'B-Problem' beim Patienten?\n1. bläuliche Verfärbung der Ohrläppchen\n2. Anstieg der Atemfrequenz\n3. Anstieg der Herzfrequenz bei Säuglingen\n4. keine spürbaren Atembewegungen\n5. sichtbare Verlegung der Atemwege\n6. zurückhaltendes Auftreten des Patienten\n7. Azetongeruch in der Ausatemluft\n8. Sichtbare Einziehung am Thorax",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 2, 4 und 5 sind zutreffend",
+        "B. Nur die Antworten 1, 2, 4, 5 und 8 sind zutreffend",
+        "C. Nur die Antworten 2, 3, 4 und 5 sind zutreffend",
+        "D. Alle Antworten 1 bis 8 sind zutreffend",
+        "E. Nur die Antworten 3, 6 und 7 sind zutreffend"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 72,
+      "question": "Was tun bei einem Unfall in einer Hochspannungsanlage?\n1. Es ist grundsätzlich ein Sicherheitsabstand einzuhalten und an die Gefahr der Schrittspannung zu denken\n2. Die Anlage muss von autorisiertem Fachpersonal gesichert werden\n3. Der stromführende Leiter soll möglichst mit einer Holzstange vom Patienten entfernt werden\n4. Der Verletzte ist sofort zu retten, dabei dürfen keine Metallteile berührt werden\n5. Vor betreten der Anlage muss diese mit einer Prüflampe auf Spannungsfreiheit kontrolliert werden",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 2, 4 und 5 sind zutreffend",
+        "B. Nur die Antworten 1 und 2 sind zutreffend",
+        "C. Nur die Antworten 1, 2 und 4 sind zutreffend",
+        "D. Nur die Antworten 3 und 5 sind zutreffend",
+        "E. Nur die Antworten 1, 2, 3 und 5 sind zutreffend"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 73,
+      "question": "Was befindet sich im Pleuraspalt?",
+      "type": "text",
+      "correctAnswer": "seröse Flüssigkeit",
+      "acceptedAnswers": ["seröse Flüssigkeit", "Seröse Flüssigkeit", "Pleuraflüssigkeit"]
+    },
+    {
+      "id": 74,
+      "question": "Unter Pulsoxymetrie versteht man...",
+      "type": "multiple",
+      "options": [
+        "A. die Messung des Kohlendioxidpartialdrucks im Blut",
+        "B. die Bestimmung der Sauerstoffbindungsfähigkeit des Hämoglobins",
+        "C. ein Verfahren zur Bestimmung der relativen Sauerstoffsättigung des Blutes",
+        "D. ein Verfahren zur Bestimmung der Herzfrequenz",
+        "E. ein invasives Messsystem zur Bestimmung der intraarteriellen Pulswanderung"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 75,
+      "question": "Was versteht man unter einem Parasuizid?",
+      "type": "text",
+      "correctAnswer": "Suizidversuch ohne ernsthafte Tötungsabsicht/Hilferuf",
+      "acceptedAnswers": ["Suizidversuch ohne ernsthafte Tötungsabsicht", "Hilferuf", "Parasuizid"]
+    },
+    {
+      "id": 76,
+      "question": "Welche der folgenden Aussagen zum Umgang mit Patienten sind zutreffend?\n1. Notfallpatienten bedürfen einer besonders intensiven Betreuung\n2. Notfallpatienten benötigen nur geringe Zuwendung, meist sind sie bewusstlos\n3. Zuwendung ist ein Grundbedürfnis des Menschen\n4. Das Bedürfnis nach Zuwendung äußert sich dadurch, dass der Patient Kontakt sucht\n5. Angehörige können den Notfallpatienten allein versorgen",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 3 und 4 sind zutreffend",
+        "B. Alle Antworten 1 bis 5 sind zutreffend",
+        "C. Nur die Antworten 2, 4 und 5 sind zutreffend",
+        "D. Nur die Antworten 1, 3 und 5 sind zutreffend",
+        "E. Nur die Antworten 1, 2 und 5 sind zutreffend"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": 77,
+      "question": "Was versteht man unter 'Inkubationszeit'?",
+      "type": "text",
+      "correctAnswer": "Zeit von der Ansteckung eines Krankheitserregers bis zum Ausbruch der Krankheit",
+      "acceptedAnswers": ["Zeit von der Ansteckung bis zum Ausbruch", "Inkubationszeit"]
+    },
+    {
+      "id": 78,
+      "question": "Was ist die Rechtsgrundlage für den 'Rechtfertigenden Notstand'? Bitte nennen Sie Gesetzbuch und Paragraph!",
+      "type": "text",
+      "correctAnswer": "§34 StGB",
+      "acceptedAnswers": ["§34 StGB", "34 StGB", "§ 34 StGB", "Paragraph 34 StGB"]
+    },
+    {
+      "id": 79,
+      "question": "Welche der folgenden Aussagen zu Erfrierungen sind nicht zutreffend?\n1. Die Einteilung der betroffenen Körperoberfläche erfolgt analog der 9er Regel bei Verbrennungen\n2. Das komplette Ausmaß der Erfrierung zeigt sich erst nach Tagen\n3. Unter einer Erfrierung versteht man das Absinken der Körperkerntemperatur unter 36°C\n4. Eine Erfrierung ist ein lokal begrenztes Geschehen\n5. Erfrierungen und Unterkühlungen treten stets gemeinsam auf",
+      "type": "multiple",
+      "options": [
+        "A. Alle Antworten 1 bis 5 sind anzukreuzen",
+        "B. Nur die Antworten 1, 3 und 5 sind anzukreuzen",
+        "C. Nur die Antworten 2, 3, 4 und 5 sind anzukreuzen",
+        "D. Nur die Antworten 1, 2, 3 und 5 sind anzukreuzen",
+        "E. Nur die Antworten 2 und 4 sind anzukreuzen"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 80,
+      "question": "Wann wenden Sie die Fritsch'sche Lagerung an?",
+      "type": "text",
+      "correctAnswer": "bei gynäkologischer Blutung",
+      "acceptedAnswers": ["bei gynäkologischer Blutung", "gynäkologische Blutung", "Geburt"]
+    },
+    {
+      "id": 81,
+      "question": "Was kann die Ursache für die weiß-blaue Verfärbung einer Extremität sein, die später zyanotisch wird und mit zunehmendem, plötzlich einsetzendem Schmerz einhergeht?",
+      "type": "text",
+      "correctAnswer": "arterieller Verschluss",
+      "acceptedAnswers": ["arterieller Verschluss", "Arterienverschluss", "arterielle Thrombose"]
+    },
+    {
+      "id": 82,
+      "question": "Welche der folgenden Akronyme befinden sich in sinnvoller Reihenfolge?",
+      "type": "multiple",
+      "options": [
+        "A. ROSC – HLW -HHHH – HITS -TOD",
+        "B. HELD – KASPERLE – WASB",
+        "C. GAMS – cABCDE – 4A1C4E – SAMPLER",
+        "D. SSSS – GCS – cABCDE – SAMPLERs – OPQRST",
+        "E. SSSS – WASB – cABCDE – SAMPLERs - OPQRST"
+      ],
+      "correctAnswer": "E"
+    },
+    {
+      "id": 83,
+      "question": "Bei welcher Erkrankung der Atemwege treten ein Spasmus der Bronchialmuskulatur, eine Schwellung der Schleimhäute sowie eine Produktion von zähem Schleim auf?",
+      "type": "text",
+      "correctAnswer": "Asthma bronchiale",
+      "acceptedAnswers": ["Asthma bronchiale", "Asthma"]
+    },
+    {
+      "id": 84,
+      "question": "Was ist ein Lungenemphysem?\n1. eine chronische Überblähung der Lunge\n2. eine Aussackung der Alveolen\n3. eine Wasseransammlung in der Lunge\n4. eine Begleiterscheinung bei einem Pneumothorax\n5. ein geplatztes Lungenbläschen",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 4 und 5 sind zutreffend",
+        "B. Nur die Antworten 1 und 2 sind zutreffend",
+        "C. Nur die Antworten 2 und 5 sind zutreffend",
+        "D. Nur die Antworten 1, 3 und 5 sind zutreffend",
+        "E. Nur die Antworten 1, 2 und 4 sind zutreffend"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": 85,
+      "question": "Welche Gefahren besteht bei einem Schädel-Hirn-Trauma im Allgemeinen?\n1. Aspiration von Erbrochenem\n2. Aspiration durch Blut\n3. Bewusstlosigkeit\n4. Verletzung der Halswirbelsäule\n5. Herzrhythmusstörungen",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 2, 3 und 4 sind zutreffend",
+        "B. Nur die Antworten 3, 4 und 5 sind zutreffend",
+        "C. Nur die Antworten 3 und 4 sind zutreffend",
+        "D. Alle Antworten 1 bis 5 sind zutreffend",
+        "E. Nur die Antworten 1, 3 und 4 sind zutreffend"
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 86,
+      "question": "Worauf deutet eine Krepitation hin?",
+      "type": "text",
+      "correctAnswer": "Fraktur",
+      "acceptedAnswers": ["Fraktur", "Knochenbruch", "Bruch"]
+    },
+    {
+      "id": 87,
+      "question": "Zu welcher Vergiftung kann es durch den Genuss von Tollkirschen kommen?",
+      "type": "text",
+      "correctAnswer": "Atropin",
+      "acceptedAnswers": ["Atropin", "Atropinvergiftung"]
+    },
+    {
+      "id": 88,
+      "question": "Wann darf für einen Patienten eine Zwangseinweisung ausgesprochen werden?\n1. wenn es das Rettungspersonal für notwendig hält\n2. wenn es der Notarzt für notwendig hält\n3. wenn eine Gefahr vom Patienten für sich selbst oder für andere ausgeht\n4. wenn die Angehörigen es für nötig halten",
+      "type": "multiple",
+      "options": [
+        "A. Nur die Antworten 1, 2 und 3 sind zutreffend",
+        "B. Nur die Antwort 3 ist zutreffend",
+        "C. Alle Antworten 1 bis 4 sind zutreffend",
+        "D. Keine der Aussagen 1 bis 4 ist zutreffend",
+        "E. Nur die Antworten 2 und 3 sind zutreffend"
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": 89,
+      "question": "Wie lange reicht ihr Sauerstoffvorrat maximal, wenn aus einer Zweiliterflasche mit 160 bar Fülldruck 8 Liter pro Minute verabreicht werden?",
+      "type": "text",
+      "correctAnswer": "40 min",
+      "acceptedAnswers": ["40", "40 min", "40min", "40 Minuten"]
+    },
+    {
+      "id": 90,
+      "question": "Welche der folgenden Aussagen zum Schock sind richtig?\n1. Der Schock ist durch ein Missverhältnis zwischen vorhandener und benötigter Blut- und damit Sauerstoffmenge gekennzeichnet\n2. Unabhängig vom Auslöser verlaufen alle Schockformen ab einem gewissen Punkt gleich\n3. Schock ist durch absoluten Volumenmangel gekennzeichnet\n4. Folgen eines Schocks sind Gewebshypoxie, metabolische Azidose und Zelltod\n5. In der Präschockphase kommt es zunächst zu einer respiratorischen Alkalose\n6. Durch Zentralisation wird zunächst versucht, lebenswichtige Organe bestmöglich weiterzuversorgen",
+      "type": "multiple",
+      "options": [
+        "A. Alle Antworten 1 bis 6 sind zutreffend",
+        "B. Nur die Antworten 2, 4 und 6 sind zutreffend",
+        "C. Nur die Antworten 1, 2, 4 und 6 sind zutreffend",
+        "D. Nur die Antworten 1, 3, 4 und 6 sind zutreffend",
+        "E. Nur die Antworten 1, 2, 3 und 6 sind zutreffend"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 91,
+      "question": "Wie hoch ist der reguläre diastolische Blutdruck bei einem gesunden Erwachsenen in Ruhe?",
+      "type": "text",
+      "correctAnswer": "60-90mmHg",
+      "acceptedAnswers": ["60-90", "60-90mmHg", "60-90 mmHg", "80"]
+    },
+    {
+      "id": 92,
+      "question": "Was verbirgt sich hinter der Abkürzung 'STU'?",
+      "type": "text",
+      "correctAnswer": "schnelle Trauma-Untersuchung",
+      "acceptedAnswers": ["schnelle Trauma-Untersuchung", "Schnelle Traumauntersuchung", "STU"]
+    },
+    {
+      "id": 93,
+      "question": "Was versteht man unter einer Phobie?",
+      "type": "text",
+      "correctAnswer": "extreme unbegründete Angst",
+      "acceptedAnswers": ["extreme unbegründete Angst", "Angststörung", "extreme Angst"]
+    },
+    {
+      "id": 94,
+      "question": "Was versteht man unter Auskultation?",
+      "type": "text",
+      "correctAnswer": "Abhören der Lunge mit einem Stethoskop",
+      "acceptedAnswers": ["Abhören der Lunge", "Abhören", "Auskultation"]
+    },
+    {
+      "id": 95,
+      "question": "Welche Atmung ist typisch für Zustände mit erniedrigtem pH-Wert im Blut?",
+      "type": "text",
+      "correctAnswer": "Kussmaul-Atmung",
+      "acceptedAnswers": ["Kussmaul-Atmung", "Kussmaul Atmung", "Kussmaulatmung"]
+    },
+    {
+      "id": 96,
+      "question": "Wie viele Liter Sauerstoff müssen bei der Anwendung einer Sauerstoffmaske mit Reservoir mindestens pro Minute verabreicht werden?",
+      "type": "text",
+      "correctAnswer": "6 l/min",
+      "acceptedAnswers": ["6", "6 l/min", "6l/min", "6 Liter"]
+    },
+    {
+      "id": 97,
+      "question": "Wie lautet der Oberbegriff für Erkrankungen, die mit einer Durchblutungsstörung des Herzmuskels einhergehen?",
+      "type": "text",
+      "correctAnswer": "ACS",
+      "acceptedAnswers": ["ACS", "Akutes Koronarsyndrom", "Koronarsyndrom"]
+    },
+    {
+      "id": 98,
+      "question": "Bei welchem Krankheitsbild ist die Rückatmung von CO2 indiziert?",
+      "type": "text",
+      "correctAnswer": "Hyperventilation",
+      "acceptedAnswers": ["Hyperventilation"]
+    },
+    {
+      "id": 99,
+      "question": "Wodurch wird der Geburtsvorgang eingeleitet?",
+      "type": "text",
+      "correctAnswer": "Platzen der Fruchtblase",
+      "acceptedAnswers": ["Platzen der Fruchtblase", "Blasensprung", "Fruchtblasensprung"]
+    },
+    {
+      "id": 100,
+      "question": "Beschreiben Sie die 'Herzbettlagerung'?",
+      "type": "text",
+      "correctAnswer": "Oberkörper hoch, Beine hängen lassen",
+      "acceptedAnswers": ["Oberkörper hoch, Beine hängen lassen", "Oberkörper hoch Beine runter", "halbsitzend"]
+    }
+  ]
+}
